@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#f5eddc">
+  <meta name="description" content="五珍燕数字食养服务平台——了解原料溯源、非遗工艺、药食科普与体质食养推荐。">
+  <title>五珍燕数字食养服务平台</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero__eyebrow">
+        <span></span>
+        五珍入膳 · 燕承古味
+        <span></span>
+      </div>
+      <div class="brand-mark" aria-hidden="true">
+        <span>五</span>
+        <i></i>
+      </div>
+      <h1 id="page-title">五珍燕数字食养服务平台</h1>
+      <p>一码了解原料溯源、非遗工艺、<br>药食科普与体质食养推荐</p>
+      <div class="hero__leaf hero__leaf--left" aria-hidden="true"></div>
+      <div class="hero__leaf hero__leaf--right" aria-hidden="true"></div>
+    </section>
+
+    <section class="modules" aria-labelledby="module-title">
+      <div class="section-heading">
+        <span class="section-heading__line"></span>
+        <h2 id="module-title">数字食养服务</h2>
+        <span class="section-heading__line"></span>
+      </div>
+
+      <div class="module-list">
+        <button class="module-card is-pending" type="button" data-feature="原料溯源">
+          <span class="module-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><path d="M9 34c5-7 10-11 18-12M22 13c6 0 11 4 12 10-6 1-11-1-14-6M27 22c1-6 5-10 11-11 1 6-1 11-7 14M15 37c7-2 14-2 21 0"/></svg>
+          </span>
+          <span class="module-card__content">
+            <strong>原料溯源</strong>
+            <small>查看苍南本地药食原料来源与示范批次信息</small>
+          </span>
+          <span class="module-card__arrow" aria-hidden="true">›</span>
+        </button>
+
+        <button class="module-card is-pending" type="button" data-feature="非遗工艺和生产流程">
+          <span class="module-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><path d="M12 37h24M15 37V19h18v18M12 19h24l-5-7H17l-5 7ZM19 37V27h10v10M24 12V8"/><path d="M9 19h30"/></svg>
+          </span>
+          <span class="module-card__content">
+            <strong>非遗工艺和生产流程</strong>
+            <small>了解矾山肉燕非遗工艺与生产加工流程</small>
+          </span>
+          <span class="module-card__arrow" aria-hidden="true">›</span>
+        </button>
+
+        <button class="module-card module-card--active" id="knowledge-entry" type="button" aria-controls="knowledge-detail" aria-expanded="false">
+          <span class="module-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><path d="M10 13h10c3 0 5 2 5 5v21c0-3-2-5-5-5H10V13Zm28 0H28c-2 0-3 1-3 3v23c0-3 2-5 5-5h8V13Z"/><path d="M15 20h5M15 25h5M30 20h4M30 25h4"/></svg>
+          </span>
+          <span class="module-card__content">
+            <strong>药食同源科普</strong>
+            <small>了解五珍药食原料与汤料搭配逻辑</small>
+            <em>点击查看科普</em>
+          </span>
+          <span class="module-card__arrow" aria-hidden="true">›</span>
+        </button>
+
+        <button class="module-card is-pending" type="button" data-feature="AI体质自测">
+          <span class="module-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><path d="M13 37c1-7 5-11 11-11s10 4 11 11M24 24a7 7 0 1 0 0-14 7 7 0 0 0 0 14Z"/><path d="M35 10v8M31 14h8"/></svg>
+          </span>
+          <span class="module-card__content">
+            <strong>AI体质自测</strong>
+            <small>根据体质特征推荐适配汤料包</small>
+          </span>
+          <span class="module-card__arrow" aria-hidden="true">›</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="knowledge" id="knowledge-detail" aria-labelledby="knowledge-title" hidden>
+      <div class="knowledge__header">
+        <button class="back-button" id="detail-close" type="button" aria-label="收起科普详情">
+          <span aria-hidden="true">‹</span> 返回首页
+        </button>
+        <span class="knowledge__tag">食养小课堂</span>
+      </div>
+
+      <div class="knowledge__title-wrap">
+        <span class="seal" aria-hidden="true">食养</span>
+        <div>
+          <p>FOOD &amp; WELLNESS</p>
+          <h2 id="knowledge-title">药食同源科普</h2>
+        </div>
+      </div>
+
+      <article class="intro-card">
+        <h3><span>壹</span> 什么是药食同源？</h3>
+        <p>药食同源是指部分食材兼具日常食用价值与传统食养价值，可在合理搭配下融入日常饮食场景。五珍燕以苍南肉燕为基础，结合黄精、山药、茯苓、莲子、芡实等药食同源原料，打造更符合现代轻食养需求的康养肉燕产品。</p>
+      </article>
+
+      <div class="ingredients-heading">
+        <div>
+          <span>贰</span>
+          <h3>五珍药食原料科普</h3>
+        </div>
+        <p>五味相合 · 温润入膳</p>
+      </div>
+
+      <div class="ingredient-list">
+        <article class="ingredient-card">
+          <div class="ingredient-card__number">01</div>
+          <div><h4>黄精</h4><p>常见药食同源原料，适合清润滋养类汤品搭配。</p></div>
+        </article>
+        <article class="ingredient-card">
+          <div class="ingredient-card__number">02</div>
+          <div><h4>山药</h4><p>口感温和，适合日常健脾类膳食搭配。</p></div>
+        </article>
+        <article class="ingredient-card">
+          <div class="ingredient-card__number">03</div>
+          <div><h4>茯苓</h4><p>适合清淡温和型食养组合，常与山药、莲子等搭配。</p></div>
+        </article>
+        <article class="ingredient-card">
+          <div class="ingredient-card__number">04</div>
+          <div><h4>莲子</h4><p>常用于家常汤品，具有清香、温和的食用特点。</p></div>
+        </article>
+        <article class="ingredient-card">
+          <div class="ingredient-card__number">05</div>
+          <div><h4>芡实</h4><p>常见于传统食养汤品，可与莲子、山药形成稳养型搭配。</p></div>
+        </article>
+      </div>
+
+      <aside class="notice">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8v5M12 17h.01M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg>
+        <p>本页面内容为药食同源知识科普，不替代医疗建议。具体食用应结合个人体质与实际情况。</p>
+      </aside>
+    </section>
+
+    <footer>
+      <span></span>
+      <p>五珍燕 · 让传统食养融入日常</p>
+      <span></span>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-hidden="true">
+    <div class="toast__icon">!</div>
+    <div><strong>敬请期待</strong><p>功能开发中，后续将进一步完善。</p></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
